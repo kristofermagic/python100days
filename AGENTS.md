@@ -1,4 +1,4 @@
-# Python course workspace instructions
+`# Python course workspace instructions
 
 Read README.md, progress.md, and the selected daily project's README before making changes.
 

@@ -6,4 +6,4 @@ Course: To be added
 | --- | --- | --- | --- | --- |
 | 2026-12-03 | 001 | [Band Name Generator](projects/2026-12-03-day-001/) | Complete | Verified city and pet inputs produce the band name Brooklyn Luna. |
 | 2026-12-03 | 002 | [Tip Calculator and data types](projects/2026-12-03-day-002/) | In progress | Added data type practice; verified a $100 bill with a 15% tip split between 2 people returns $57.50 each. |
-| 2026-12-03 | 003 | [Conditionals and scope](projects/2026-12-03-day-003/) | Ready to start | Conditional statements, logical operators, code blocks and scope; starter script verified. |
+| 2026-12-03 | 003 | [Conditionals and scope](projects/2026-12-03-day-003/) | In progress | Added BMI practice and Treasure Island; verified the winning path, red door, and swim outcomes. |

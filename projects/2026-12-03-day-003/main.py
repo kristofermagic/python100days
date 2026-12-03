@@ -1,8 +1,83 @@
 """Daily Python course project."""
 
+# day 3 If else statements
+
+def bmi():
+    weight = 68
+    height = 1.65
+
+    bmi = round(weight / (height ** 2))
+
+    # 🚨 Do not modify the values above
+    # Write your code below 👇
+
+    if bmi < 18.5:
+        print(f"bmi:{bmi} underweight")
+    elif bmi < 25:
+        print(f"bmi:{bmi} normal weight")
+    else:
+        print(f"bmi:{bmi} overweight") 
+
+def practice():
+    bmi()
+
+def print_logo():
+    print('''
+    *******************************************************************************
+          |                   |                  |                     |
+ _________|________________.=""_;=.______________|_____________________|_______
+|                   |  ,-"_,=""     `"=.|                  |
+|___________________|__"=._o`"-._        `"=.______________|___________________
+          |                `"=._o`"=._      _`"=._                     |
+ _________|_____________________:=._o "=._."_.-="'"=.__________________|_______
+|                   |    __.--" , ; `"=._o." ,-"""-._ ".   |
+|___________________|_._"  ,. .` ` `` ,  `"-._"-._   ". '__|___________________
+          |           |o`"=._` , "` `; .". ,  "-._"-._; ;              |
+ _________|___________| ;`-.o`"=._; ." ` '`."\` . "-._ /_______________|_______
+|                   | |o;    `"-.o`"=._``  '` " ,__.--o;   |
+|___________________|_| ;     (#) `-.o `"=.`_.--"_o.-; ;___|___________________
+____/______/______/___|o;._    "      `".o|o_.--"    ;o;____/______/______/____
+/______/______/______/_"=._o--._        ; | ;        ; ;/______/______/______/_
+____/______/______/______/__"=._o--._   ;o|o;     _._;o;____/______/______/____
+/______/______/______/______/____"=._o._; | ;_.--"o.--"_/______/______/______/_
+____/______/______/______/______/_____"=.o|o_.--""___/______/______/______/____
+/______/______/______/______/______/______/______/______/______/______/[TomekK]
+*******************************************************************************
+''')
+
+    
+def treasure_island():
+
+    print_logo()
+    print("Welcome to Treasure Island.")
+    print("Your mission is to find the treasure.")
+
+    direction = input("You're at a cross road. Where do you want to go? Type 'left' or 'right' ")
+    if direction == "left":
+        action = input("You've come to a lake. There is an island in the middle of the lake. Type 'wait' to wait for a boat. Type 'swim' to swim across. ")
+        if action == "wait":
+            door = input("You arrive at the island unharmed. There is a house with 3 doors. One red, one yellow and one blue. Which colour do you choose? ")
+            if door == "red":
+                print("It's a room full of fire. Game Over.")
+            elif door == "yellow":
+                print("You found the treasure! You Win!")
+            elif door == "blue":
+                print("You enter a room of beasts. Game Over.")
+            else:
+                print("You chose a door that doesn't exist. Game Over.")
+        else:
+            print("You get attacked by an angry trout. Game Over.")
 
 def main():
     print("Ready for today's Python project!")
+
+    print("Let's calculate your BMI!")
+    #practice()
+
+    #Exercise 1: Treasure Island
+
+    treasure_island()
+    
 
 
 if __name__ == "__main__":

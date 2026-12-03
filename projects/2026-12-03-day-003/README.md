@@ -3,7 +3,7 @@
 - Date: 2026-12-03
 - Course lesson: Day 3 — Conditional statements, logical operators, code blocks and scope
 - Goal: Practice making decisions with conditions, combining conditions, indenting code blocks, and understanding where variables can be used.
-- Status: Ready to start
+- Status: In progress — Treasure Island sample paths verified
 
 ## Run
 
@@ -16,7 +16,8 @@ python main.py
 
 ## What I learned
 
-Add your notes here.
+If condition else
+
 
 ## Next steps
 

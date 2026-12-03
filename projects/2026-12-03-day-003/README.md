@@ -18,6 +18,8 @@ python main.py
 
 If condition else
 
+resorce: https://ascii.co.uk/art/treasure
+you can find the diffent tipes of figures in the above link
 
 ## Next steps
 

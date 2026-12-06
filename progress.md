@@ -8,4 +8,4 @@ Course: To be added
 | 2026-12-03 | 002 | [Tip Calculator and data types](projects/2026-12-03-day-002/) | In progress | Added data type practice; verified a $100 bill with a 15% tip split between 2 people returns $57.50 each. |
 | 2026-12-03 | 003 | [Conditionals and scope](projects/2026-12-03-day-003/) | In progress | Added BMI practice and Treasure Island; verified the winning path, red door, and swim outcomes. |
 | 2026-12-03 | 004 | [Rock, Paper, Scissors](projects/2026-12-03-day-004/) | In progress | Added random choice practice and game; verified all 9 game outcomes and invalid numeric choices -1 and 3. |
-| 2026-12-03 | 005 | [Loops, Range, Code Blocks](projects/2026-12-03-day-005/) | Ready to start | Starter script verified; exercise requirements to be added. |
+| 2026-12-03 | 005 | [Loops, Range, Code Blocks](projects/2026-12-03-day-005/) | In progress | Added loop practice and password generator with explanatory comments; ran with 4 letters, 2 symbols, and 2 digits. |

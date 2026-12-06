@@ -3,7 +3,7 @@
 - Date: 2026-12-03
 - Course lesson: Day 5 — Loops, Range, Code Blocks
 - Goal: Practice repeating actions with loops, using range(), and organizing indented code blocks.
-- Status: Ready to start
+- Status: In progress — loop practice and password generator checked with sample input
 
 ## Run
 
@@ -16,7 +16,8 @@ python main.py
 
 ## What I learned
 
-Add your notes here.
+Loops, Range and Blocks of Code, list
+
 
 ## Next steps
 

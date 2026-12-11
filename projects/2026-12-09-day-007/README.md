@@ -13,6 +13,8 @@ Repeated guesses do not use another attempt. Uppercase guesses are converted to
 lowercase automatically.
 Surrounding spaces are removed. Enter one letter from `a` to `z`; empty input,
 numbers, symbols, and multiple characters are rejected without using an attempt.
+After each valid, new guess, the game shows the current word and remaining
+incorrect attempts. Only a new incorrect letter reduces the remaining attempts.
 
 ## Run
 
@@ -41,6 +43,7 @@ python main.py
 - `get_random_word()` selects the secret word.
 - `end_game()` checks the winning and losing rules and returns `won` and `lost`.
 - `get_player_guess()` normalizes input and asks again until it is one letter from `a` to `z`.
+- `print_game_status()` displays the current word and remaining attempts.
 - `play()` manages input, updates guesses, and displays the result.
 
 ## Checks performed for version 1.0.0
@@ -60,12 +63,17 @@ without recording a guess or using an attempt. Also verified uppercase and
 surrounding spaces, repeated guesses after normalization, winning, and losing
 after six incorrect letters.
 
+### Version 2 work — SCRUM-5
+
+Implemented current-word and remaining-attempt feedback after each valid, new
+guess. Checked correct and incorrect letters, invalid input, repeated guesses,
+and the final winning and losing turns. Only new incorrect letters reduce
+attempts; a losing turn displays zero attempts remaining.
+
 ### Remaining improvements
 
-1. Show the remaining attempts and current word after every new guess,
-   including an incorrect guess.
-2. Add Hangman ASCII art that changes after each incorrect guess.
-3. Offer a replay option after a win or loss.
-4. Save automated checks for input validation, repeated guesses, and ending rules.
+1. Add Hangman ASCII art that changes after each incorrect guess.
+2. Offer a replay option after a win or loss.
+3. Save automated checks for input validation, repeated guesses, and ending rules.
 
 Version 1.0.0 is saved under the Git tag `v1.0.0`.

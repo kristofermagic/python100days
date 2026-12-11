@@ -10,4 +10,4 @@ Course: To be added
 | 2026-12-03 | 004 | [Rock, Paper, Scissors](projects/2026-12-03-day-004/) | In progress | Added random choice practice and game; verified all 9 game outcomes and invalid numeric choices -1 and 3. |
 | 2026-12-03 | 005 | [Loops, Range, Code Blocks](projects/2026-12-03-day-005/) | In progress | Added loop practice and password generator with explanatory comments; ran with 4 letters, 2 symbols, and 2 digits. |
 | 2026-12-05 | 006 | [Day 006](projects/2026-12-05-day-006/) | Ready to start | Starter script verified; add the lesson title and goal. |
-| 2026-12-09 | 007 | [Hangman](projects/2026-12-09-day-007/) | In progress | Published v1.0.0; implemented SCRUM-4 input validation for version 2. Verified invalid input uses no attempts, normalization, repeats, wins and six-mistake losses. |
+| 2026-12-09 | 007 | [Hangman](projects/2026-12-09-day-007/) | In progress | Published v1.0.0; implemented SCRUM-4 validation and SCRUM-5 word/attempt feedback. Checked correct, incorrect, invalid and repeated guesses, plus final winning and losing turns. |

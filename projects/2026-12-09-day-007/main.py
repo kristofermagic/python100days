@@ -40,6 +40,12 @@ def get_player_guess() -> str:
             return guess
         print("Please enter a single letter from a to z.")
 
+def print_game_status(target_word, incorrect_attempts):
+    """Display the revealed letters and remaining incorrect attempts."""
+    print("Current word: " + " ".join(target_word))
+    remaining_attempts = constants["max_attempts"] - incorrect_attempts
+    print(f"Remaining attempts: {remaining_attempts}")
+
 def play():
     """Play Hangman until the word is guessed or six incorrect guesses are made."""
 
@@ -68,10 +74,11 @@ def play():
                 if letter == guess:
                     target_word[index] = guess
             print(f"Correct guess! The letter '{guess}' is in the word.")
-            print("Current word: ", " ".join(target_word))
         else:
             incorrect_letters.append(guess)
             print(f"Incorrect guess. Try again. --> {' '.join(incorrect_letters)}")
+
+        print_game_status(target_word, len(incorrect_letters))
 
     if status["won"]:
         print("Congratulations! You've guessed the word: " + secret_word)

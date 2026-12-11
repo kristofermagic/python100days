@@ -32,6 +32,14 @@ def end_game(target_word, incorrect_attempts) -> dict:
         "lost": incorrect_attempts >= constants["max_attempts"],
     }
 
+def get_player_guess() -> str:
+    """Ask again until the player enters one letter from a to z."""
+    while True:
+        guess = input("Enter a letter: ").strip().lower()
+        if len(guess) == 1 and guess in "abcdefghijklmnopqrstuvwxyz":
+            return guess
+        print("Please enter a single letter from a to z.")
+
 def play():
     """Play Hangman until the word is guessed or six incorrect guesses are made."""
 
@@ -49,13 +57,13 @@ def play():
         if status["won"] or status["lost"]:
             break
 
-        guess = input("Enter a letter: ").lower()
+        guess = get_player_guess()
         if guess in guessed_letters:
             print("You've already guessed that letter.")
             continue
 
         guessed_letters.append(guess)
-        if len(guess) == 1 and guess in secret_word:
+        if guess in secret_word:
             for index, letter in enumerate(secret_word):
                 if letter == guess:
                     target_word[index] = guess

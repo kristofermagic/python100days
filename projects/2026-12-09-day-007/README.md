@@ -11,6 +11,8 @@ Guess one letter at a time to reveal a randomly selected programming language.
 You win when all letters are revealed and lose after six incorrect guesses.
 Repeated guesses do not use another attempt. Uppercase guesses are converted to
 lowercase automatically.
+Surrounding spaces are removed. Enter one letter from `a` to `z`; empty input,
+numbers, symbols, and multiple characters are rejected without using an attempt.
 
 ## Run
 
@@ -38,6 +40,7 @@ python main.py
 - `print_welcome_message()` displays the banner and attempt limit.
 - `get_random_word()` selects the secret word.
 - `end_game()` checks the winning and losing rules and returns `won` and `lost`.
+- `get_player_guess()` normalizes input and asks again until it is one letter from `a` to `z`.
 - `play()` manages input, updates guesses, and displays the result.
 
 ## Checks performed for version 1.0.0
@@ -49,13 +52,20 @@ python main.py
 
 ## Next steps
 
-1. Validate input before recording a guess: accept one letter, trim surrounding
-   spaces, and ask again for empty input, numbers, or multiple characters.
-   Currently, these invalid entries count as incorrect guesses.
-2. Show the remaining attempts and current word after every new guess,
+### Version 2 work — SCRUM-4
+
+Implemented player input validation. Checked empty input, spaces, numbers,
+symbols, multiple characters, and letters outside `a` to `z`. These are rejected
+without recording a guess or using an attempt. Also verified uppercase and
+surrounding spaces, repeated guesses after normalization, winning, and losing
+after six incorrect letters.
+
+### Remaining improvements
+
+1. Show the remaining attempts and current word after every new guess,
    including an incorrect guess.
-3. Add Hangman ASCII art that changes after each incorrect guess.
-4. Offer a replay option after a win or loss.
-5. Add automated checks for input validation, repeated guesses, and ending rules.
+2. Add Hangman ASCII art that changes after each incorrect guess.
+3. Offer a replay option after a win or loss.
+4. Save automated checks for input validation, repeated guesses, and ending rules.
 
 Version 1.0.0 is saved under the Git tag `v1.0.0`.

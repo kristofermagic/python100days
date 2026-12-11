@@ -15,6 +15,9 @@ Surrounding spaces are removed. Enter one letter from `a` to `z`; empty input,
 numbers, symbols, and multiple characters are rejected without using an attempt.
 After each valid, new guess, the game shows the current word and remaining
 incorrect attempts. Only a new incorrect letter reduces the remaining attempts.
+An empty gallows appears at the start. Each new incorrect guess adds one body
+part; the sixth completes the drawing. Correct, invalid, and repeated guesses
+do not advance it.
 
 ## Run
 
@@ -36,6 +39,7 @@ python main.py
 - Use `while`, `continue`, and `break` to control the game loop.
 - Use `" ".join(target_word)` to display the current word.
 - Return a dictionary from a function and read its values using keys.
+- Use raw multiline strings (`r"""..."""`) to preserve backslashes in ASCII art.
 
 ## Separation of concerns
 
@@ -43,7 +47,8 @@ python main.py
 - `get_random_word()` selects the secret word.
 - `end_game()` checks the winning and losing rules and returns `won` and `lost`.
 - `get_player_guess()` normalizes input and asks again until it is one letter from `a` to `z`.
-- `print_game_status()` displays the current word and remaining attempts.
+- `print_hangman()` selects the drawing using the number of incorrect guesses.
+- `print_game_status()` displays the drawing, current word, and remaining attempts.
 - `play()` manages input, updates guesses, and displays the result.
 
 ## Checks performed for version 1.0.0
@@ -70,10 +75,16 @@ guess. Checked correct and incorrect letters, invalid input, repeated guesses,
 and the final winning and losing turns. Only new incorrect letters reduce
 attempts; a losing turn displays zero attempts remaining.
 
+### Version 2 work — Hangman artwork
+
+Added seven ASCII drawings: empty gallows followed by six body parts. Checked
+that each incorrect guess adds exactly one part and the final drawing appears
+before the loss message. Also checked that correct, invalid, and repeated
+guesses do not advance the artwork, and the word and attempts remain visible.
+
 ### Remaining improvements
 
-1. Add Hangman ASCII art that changes after each incorrect guess.
-2. Offer a replay option after a win or loss.
-3. Save automated checks for input validation, repeated guesses, and ending rules.
+1. Offer a replay option after a win or loss.
+2. Save automated checks for input validation, repeated guesses, and ending rules.
 
 Version 1.0.0 is saved under the Git tag `v1.0.0`.

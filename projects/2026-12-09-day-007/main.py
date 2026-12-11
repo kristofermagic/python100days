@@ -40,8 +40,71 @@ def get_player_guess() -> str:
             return guess
         print("Please enter a single letter from a to z.")
 
+def print_hangman(incorrect_attempts):
+    """Display one of seven drawings, from empty gallows to six body parts."""
+    stages = [
+        r"""
+  +---+
+  |   |
+      |
+      |
+      |
+      |
+=========""",
+        r"""
+  +---+
+  |   |
+  O   |
+      |
+      |
+      |
+=========""",
+        r"""
+  +---+
+  |   |
+  O   |
+  |   |
+      |
+      |
+=========""",
+        r"""
+  +---+
+  |   |
+  O   |
+ /|   |
+      |
+      |
+=========""",
+        r"""
+  +---+
+  |   |
+  O   |
+ /|\  |
+      |
+      |
+=========""",
+        r"""
+  +---+
+  |   |
+  O   |
+ /|\  |
+ /    |
+      |
+=========""",
+        r"""
+  +---+
+  |   |
+  O   |
+ /|\  |
+ / \  |
+      |
+=========""",
+    ]
+    print(stages[incorrect_attempts])
+
 def print_game_status(target_word, incorrect_attempts):
-    """Display the revealed letters and remaining incorrect attempts."""
+    """Display the drawing, revealed letters, and remaining attempts."""
+    print_hangman(incorrect_attempts)
     print("Current word: " + " ".join(target_word))
     remaining_attempts = constants["max_attempts"] - incorrect_attempts
     print(f"Remaining attempts: {remaining_attempts}")
@@ -56,7 +119,7 @@ def play():
     guessed_letters = []
     incorrect_letters = []
 
-    print("Guess the word: " + " ".join(target_word))
+    print_game_status(target_word, len(incorrect_letters))
 
     while True:
         status = end_game(target_word, len(incorrect_letters))

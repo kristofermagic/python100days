@@ -18,6 +18,10 @@ incorrect attempts. Only a new incorrect letter reduces the remaining attempts.
 An empty gallows appears at the start. Each new incorrect guess adds one body
 part; the sixth completes the drawing. Correct, invalid, and repeated guesses
 do not advance it.
+After a win or loss, enter `y` at `Play again? (y/n)` for a fresh round, or `n`
+to exit. Uppercase answers and surrounding spaces are accepted; other answers
+prompt again. Each round randomly selects a word, which may be the same as the
+previous round, and resets guesses, attempts, and artwork.
 
 ## Run
 
@@ -50,6 +54,8 @@ python main.py
 - `print_hangman()` selects the drawing using the number of incorrect guesses.
 - `print_game_status()` displays the drawing, current word, and remaining attempts.
 - `play()` manages input, updates guesses, and displays the result.
+- `ask_play_again()` accepts a yes/no choice and returns a boolean.
+- `main()` runs rounds until the player chooses to stop, then says goodbye.
 
 ## Checks performed for version 1.0.0
 
@@ -82,9 +88,16 @@ that each incorrect guess adds exactly one part and the final drawing appears
 before the loss message. Also checked that correct, invalid, and repeated
 guesses do not advance the artwork, and the word and attempts remain visible.
 
+### Version 2 work — Replay
+
+Added a replay prompt after wins and losses. Checked `y` and `n`, uppercase and
+surrounding spaces, repeated prompts for invalid answers, and the goodbye message.
+Also played multiple rounds with controlled word choices to verify that guesses,
+revealed letters, attempts, and artwork reset, and each round selects a word again.
+
 ### Remaining improvements
 
-1. Offer a replay option after a win or loss.
-2. Save automated checks for input validation, repeated guesses, and ending rules.
+1. Save automated checks for input validation, repeated guesses, ending rules,
+   artwork, and replay.
 
 Version 1.0.0 is saved under the Git tag `v1.0.0`.

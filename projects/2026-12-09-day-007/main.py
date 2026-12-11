@@ -151,9 +151,24 @@ def play():
 
     
 
+def ask_play_again() -> bool:
+    """Ask until the player chooses to start another round or exit."""
+    while True:
+        answer = input("Play again? (y/n) ").strip().lower()
+        if answer == "y":
+            return True
+        if answer == "n":
+            return False
+        print("Please enter y or n.")
+
 def main():
+    """Run fresh rounds until the player chooses to stop."""
     print("Ready for today's Python project!")
-    play()
+    while True:
+        play()
+        if not ask_play_again():
+            print("Thanks for playing. Goodbye!")
+            break
 
 if __name__ == "__main__":
     main()

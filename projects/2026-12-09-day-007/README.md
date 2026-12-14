@@ -3,7 +3,7 @@
 - Date: 2026-12-09
 - Course lesson: Day 7 — Hangman
 - Goal: Build a word-guessing game using functions, lists, loops, and conditions.
-- Status: Version 1.0.0 published; improvements planned
+- Status: Complete — game features implemented and all 12 automated tests passed
 
 ## How to play
 
@@ -124,6 +124,8 @@ answers, normalization, and exiting with a goodbye message.
 
 ### Next steps
 
-Review the passing test results for SCRUM-8, then plan the version 2 release.
+The project is complete. All planned improvements and automated tests are implemented.
+Optionally publish a `v2.0.0` tag for the finished game; the existing release tag
+remains `v1.0.0`.
 
 Version 1.0.0 is saved under the Git tag `v1.0.0`.

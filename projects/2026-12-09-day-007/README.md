@@ -34,6 +34,23 @@ python -m pip install -r requirements.txt
 python main.py
 ```
 
+## Run automated tests — SCRUM-8
+
+From this project's folder, with its virtual environment activated:
+
+```sh
+python -m unittest discover -s . -p 'test_*.py' -v
+```
+
+Without a virtual environment, use `python3` instead of `python`. Tests use only
+Python's standard library, so no additional packages are needed.
+
+`test_main.py` contains 12 tests covering input validation, uppercase and spaces,
+attempt counts, repeated guesses, wins, losses, artwork, and replay. Tests supply
+keyboard answers with `unittest.mock.patch` and control `random.choice()` so each
+scenario produces consistent results without manual input. Terminal output is
+captured with `io.StringIO` for checking messages, drawings, and remaining attempts.
+
 ## What I learned
 
 - Use `random.choice()` to select a word from a list.
@@ -44,6 +61,8 @@ python main.py
 - Use `" ".join(target_word)` to display the current word.
 - Return a dictionary from a function and read its values using keys.
 - Use raw multiline strings (`r"""..."""`) to preserve backslashes in ASCII art.
+- Write `unittest.TestCase` methods and assertions to check expected behavior.
+- Temporarily replace keyboard input and random choices with `patch()` in tests.
 
 ## Separation of concerns
 
@@ -95,9 +114,16 @@ surrounding spaces, repeated prompts for invalid answers, and the goodbye messag
 Also played multiple rounds with controlled word choices to verify that guesses,
 revealed letters, attempts, and artwork reset, and each round selects a word again.
 
-### Remaining improvements
+### Version 2 work — SCRUM-8
 
-1. Save automated checks for input validation, repeated guesses, ending rules,
-   artwork, and replay.
+Added and ran 12 automated tests successfully. They verify invalid and repeated
+guesses preserve attempts, all occurrences of a correct letter are revealed,
+the sixth mistake ends the game, artwork advances only on new incorrect guesses,
+and replay resets round state. Replay tests cover wins, losses, invalid yes/no
+answers, normalization, and exiting with a goodbye message.
+
+### Next steps
+
+Review the passing test results for SCRUM-8, then plan the version 2 release.
 
 Version 1.0.0 is saved under the Git tag `v1.0.0`.
